@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.1dc33f20.css",
+    "main.js": "/portfolio/static/js/main.09ff54dd.js",
+    "static/js/453.8d391f7e.chunk.js": "/portfolio/static/js/453.8d391f7e.chunk.js",
+    "static/media/fa-solid-900.ttf": "/portfolio/static/media/fa-solid-900.45a265d0f07b31cde85f.ttf",
+    "static/media/project-3.jpg": "/portfolio/static/media/project-3.cec44af4984f4a3bfe65.jpg",
+    "static/media/fa-brands-400.ttf": "/portfolio/static/media/fa-brands-400.6205fd00fb1b573e9f0f.ttf",
+    "static/media/project-5.jpg": "/portfolio/static/media/project-5.1c4ddb826aa8c108b7ad.jpg",
+    "static/media/bg.png": "/portfolio/static/media/bg.cc1273af450504afe755.png",
+    "static/media/fa-solid-900.woff2": "/portfolio/static/media/fa-solid-900.fb8184add5a3101ad0a3.woff2",
+    "static/media/project-4.jpg": "/portfolio/static/media/project-4.e495fe5a128d60340db3.jpg",
+    "static/media/main-img.svg": "/portfolio/static/media/main-img.400baa4260daac98f2b2b1ccf08761c2.svg",
+    "static/media/project-1.jpg": "/portfolio/static/media/project-1.8f8b9b7268ac24cfbeab.jpg",
+    "static/media/project-2.jpg": "/portfolio/static/media/project-2.ad3517b62e2899b83329.jpg",
+    "static/media/project-6.jpg": "/portfolio/static/media/project-6.8ab29b9978b36c249012.jpg",
+    "static/media/fa-brands-400.woff2": "/portfolio/static/media/fa-brands-400.8d3cabfc66809162fb4d.woff2",
+    "static/media/fa-regular-400.ttf": "/portfolio/static/media/fa-regular-400.adc51aab4d771ab65f81.ttf",
+    "static/media/footer.png": "/portfolio/static/media/footer.7bd67c0f73571d0acc02.png",
+    "static/media/contact-img.svg": "/portfolio/static/media/contact-img.62aa99e0f3b968b5d1ce9eb047f34fc7.svg",
+    "static/media/fa-regular-400.woff2": "/portfolio/static/media/fa-regular-400.e931bc0d14f5bbb1da22.woff2",
+    "static/media/fa-v4compatibility.ttf": "/portfolio/static/media/fa-v4compatibility.2eb7b3ef25042305f3ff.ttf",
+    "static/media/fa-v4compatibility.woff2": "/portfolio/static/media/fa-v4compatibility.b3049b13a93f07e026fc.woff2",
+    "index.html": "/portfolio/index.html",
+    "main.1dc33f20.css.map": "/portfolio/static/css/main.1dc33f20.css.map",
+    "main.09ff54dd.js.map": "/portfolio/static/js/main.09ff54dd.js.map",
+    "453.8d391f7e.chunk.js.map": "/portfolio/static/js/453.8d391f7e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1dc33f20.css",
+    "static/js/main.09ff54dd.js"
+  ]
+}
